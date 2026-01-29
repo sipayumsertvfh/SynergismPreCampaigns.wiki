@@ -1,0 +1,28 @@
+This is a bit of a long list, and it's in no particular order, so this will look very messy.
+
+- The mod finally has more customized versions! As of the most recent wiki update, it's on NC-v1.0.0. (the NC stands for No Campaigns)
+- Locked the Patreon Bonus to 100% (that means 2x Quarks, Octeracts, etc.)
+- Achievements 45-47 (up to -20% taxes based on Prestige time) are no longer based on Prestige time (it's just -20% taxes always)
+- The Wow! Cube cost for Hepteracts of the Abyss is now unaffected by Singularity penalties
+- i18n has been added to Platonic Upgrades, and all of them have been rewritten in some way.
+- For that matter, I also just rewrote a ton of descriptions! There's too many to list here...
+- The perk "Golden Coins" has been buffed to actually be relevant. It now boosts all non-Tesseract Buildings and (with reduced effect) Ant production (note that the current Ant buff is not final!)
+- The "Save Offerings" toggle (found on the C15/Platonic Upgrades subtab) has been replaced with a "Buy Max" toggle
+- The perk "For the love of (the Ant) God!" now mentions previously unlisted benefits
+- Cube Upgrade automation is now available everywhere at Singularity 100 (improved from 150)
+- A mysterious perk has been added. How strange...
+- The Ultimate Pen's required Singularity and thankSing have been reduced from 300 to 277
+- Speaking of which, The Ultimate Pen now has an effect! Don't spoil the surprise...
+- Exalt 2 is limited to s275, and Exalt 6 is limited to s276
+- Messages for reaching Singularities 11, 100, and 150 have been added for warning you of penalty spikes, increased cube penalty scaling, and unique penalty changes respectively
+- The multibuy limits for Singularity and Octeract upgrades were boosted tenfold (you can now buy 1m/10m at once)
+- Golden Revolutions I, II, and III are all uncapped. Sort of. I'm pretty sure only one was ever capped.
+- Stats for Nerds has, for the most part, been improved
+
+And for some bug fixes:
+- Buying Golden Quarks now properly shows how many you bought instead of the max
+- PL-AT δ no longer incorrectly states its effect in the Quark Shop
+- The ULTIMATE Cash Grab's description now states its actual effects
+- The information about penalty spikes no longer claims that penalties grow "smoothly" after just s270 (it accounts for the singularity reducer)
+- Improved Golden Revolution IV's code so that it no longer breaks the Quarks this Singularity and Total Quarks Ever stats
+- Fixed skrauQ's stated effect being based on current Singularity (the actual effect is based on highest)
