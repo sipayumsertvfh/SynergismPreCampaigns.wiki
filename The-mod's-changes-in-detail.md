@@ -2,6 +2,7 @@ This is a bit of a long list, and it's in no particular order, so this will look
 
 - The mod finally has more customized versions! As of the most recent wiki update, it's on NC-v1.0.2 ("You call this an update?"). The NC stands for No Campaigns.
 - Locked the Patreon Bonus to 100% (that means 2x Quarks, Octeracts, etc.)
+- Refunding the Quark Shop is free
 - The Account subtab and the Event/PseudoCoin tabs no longer exist. It's not like you'd get anything out of them anyway.
 - The event code `23andme` has been brought back (or, rather, it just hasn't been removed) and is always usable
 - Achievements 45-47 (up to -20% taxes based on Prestige time) are no longer based on Prestige time (it's just -20% taxes always)
@@ -12,7 +13,8 @@ This is a bit of a long list, and it's in no particular order, so this will look
 - The "Save Offerings" toggle (found on the C15/Platonic Upgrades subtab) has been replaced with a "Buy Max" toggle
 - Season Pass Z/LOST now uses a red border to fit with the other non-refundable upgrades
 - The perk "For the love of (the Ant) God!" now mentions previously unlisted benefits
-- Cube Upgrade automation is now available everywhere at Singularity 100 (improved from 150)
+- The perk "Shop Special Offer" reaches level 3 at Singularity 37 (improved from 51)
+- Cube/Platonic Upgrade automation is unlocked 50 Singularities earlier
 - 7 new Achievements have been added. But they don't do anything! They only exist to look cool. :)
 - A mysterious perk has been added. How strange...
 - The Ultimate Pen's required Singularity and thankSing (the highest Singularity the game allows you to go to) have been reduced from 300 to 277
